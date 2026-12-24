@@ -745,6 +745,8 @@ def build_tasks() -> list[dict]:
     tasks.extend(build_verified_algorithm_tasks())
     from advanced_program_tasks import build_advanced_program_tasks
     tasks.extend(build_advanced_program_tasks())
+    from v7_target_tasks import build_v7_target_tasks
+    tasks.extend(build_v7_target_tasks())
 
     return tasks
 

@@ -1,0 +1,2664 @@
+{
+  "challenge_families": [
+    "copy_preserve_source",
+    "fixed_length_palindrome",
+    "move_and_clear",
+    "raw_array_prefix_sum",
+    "raw_array_sum",
+    "raw_product_fold",
+    "reverse_line"
+  ],
+  "challenge_usage": "evaluation only; families excluded from train/validation/test",
+  "external_sources": [
+    "https://esolangs.org/wiki/FizzBuzz"
+  ],
+  "interpreter": "/tmp/opencode/fucker-tritium-source/tritium/bfi.out",
+  "records_by_category": {
+    "algorithms": 95,
+    "arithmetic": 975,
+    "cell-management": 5,
+    "conditionals": 521,
+    "constants": 6460,
+    "io-echo": 182,
+    "io-transform": 36,
+    "loops": 9125,
+    "string-transform": 148,
+    "strings": 1106
+  },
+  "records_by_category_and_split": {
+    "algorithms": {
+      "challenge": 63,
+      "test": 3,
+      "train": 26,
+      "validation": 3
+    },
+    "arithmetic": {
+      "challenge": 48,
+      "test": 92,
+      "train": 743,
+      "validation": 92
+    },
+    "cell-management": {
+      "challenge": 2,
+      "test": 1,
+      "train": 1,
+      "validation": 1
+    },
+    "conditionals": {
+      "challenge": 0,
+      "test": 52,
+      "train": 417,
+      "validation": 52
+    },
+    "constants": {
+      "challenge": 0,
+      "test": 646,
+      "train": 5168,
+      "validation": 646
+    },
+    "io-echo": {
+      "challenge": 0,
+      "test": 18,
+      "train": 146,
+      "validation": 18
+    },
+    "io-transform": {
+      "challenge": 0,
+      "test": 4,
+      "train": 28,
+      "validation": 4
+    },
+    "loops": {
+      "challenge": 0,
+      "test": 912,
+      "train": 7301,
+      "validation": 912
+    },
+    "string-transform": {
+      "challenge": 1,
+      "test": 15,
+      "train": 117,
+      "validation": 15
+    },
+    "strings": {
+      "challenge": 0,
+      "test": 111,
+      "train": 884,
+      "validation": 111
+    }
+  },
+  "records_by_family": {
+    "arithmetic": 196,
+    "array_sum_verified": 31,
+    "ascii_100_variant_0": 1,
+    "ascii_100_variant_1": 1,
+    "ascii_100_variant_2": 1,
+    "ascii_101_variant_0": 1,
+    "ascii_101_variant_1": 1,
+    "ascii_101_variant_2": 1,
+    "ascii_102_variant_0": 1,
+    "ascii_102_variant_1": 1,
+    "ascii_102_variant_2": 1,
+    "ascii_103_variant_0": 1,
+    "ascii_103_variant_1": 1,
+    "ascii_103_variant_2": 1,
+    "ascii_104_variant_0": 1,
+    "ascii_104_variant_1": 1,
+    "ascii_104_variant_2": 1,
+    "ascii_105_variant_0": 1,
+    "ascii_105_variant_1": 1,
+    "ascii_105_variant_2": 1,
+    "ascii_106_variant_0": 1,
+    "ascii_106_variant_1": 1,
+    "ascii_106_variant_2": 1,
+    "ascii_107_variant_0": 1,
+    "ascii_107_variant_1": 1,
+    "ascii_107_variant_2": 1,
+    "ascii_108_variant_0": 1,
+    "ascii_108_variant_1": 1,
+    "ascii_108_variant_2": 1,
+    "ascii_109_variant_0": 1,
+    "ascii_109_variant_1": 1,
+    "ascii_109_variant_2": 1,
+    "ascii_110_variant_0": 1,
+    "ascii_110_variant_1": 1,
+    "ascii_110_variant_2": 1,
+    "ascii_111_variant_0": 1,
+    "ascii_111_variant_1": 1,
+    "ascii_111_variant_2": 1,
+    "ascii_112_variant_0": 1,
+    "ascii_112_variant_1": 1,
+    "ascii_112_variant_2": 1,
+    "ascii_113_variant_0": 1,
+    "ascii_113_variant_1": 1,
+    "ascii_113_variant_2": 1,
+    "ascii_114_variant_0": 1,
+    "ascii_114_variant_1": 1,
+    "ascii_114_variant_2": 1,
+    "ascii_115_variant_0": 1,
+    "ascii_115_variant_1": 1,
+    "ascii_115_variant_2": 1,
+    "ascii_116_variant_0": 1,
+    "ascii_116_variant_1": 1,
+    "ascii_116_variant_2": 1,
+    "ascii_117_variant_0": 1,
+    "ascii_117_variant_1": 1,
+    "ascii_117_variant_2": 1,
+    "ascii_118_variant_0": 1,
+    "ascii_118_variant_1": 1,
+    "ascii_118_variant_2": 1,
+    "ascii_119_variant_0": 1,
+    "ascii_119_variant_1": 1,
+    "ascii_119_variant_2": 1,
+    "ascii_120_variant_0": 1,
+    "ascii_120_variant_1": 1,
+    "ascii_120_variant_2": 1,
+    "ascii_121_variant_0": 1,
+    "ascii_121_variant_1": 1,
+    "ascii_121_variant_2": 1,
+    "ascii_122_variant_0": 1,
+    "ascii_122_variant_1": 1,
+    "ascii_122_variant_2": 1,
+    "ascii_123_variant_0": 1,
+    "ascii_123_variant_1": 1,
+    "ascii_123_variant_2": 1,
+    "ascii_124_variant_0": 1,
+    "ascii_124_variant_1": 1,
+    "ascii_124_variant_2": 1,
+    "ascii_125_variant_0": 1,
+    "ascii_125_variant_1": 1,
+    "ascii_125_variant_2": 1,
+    "ascii_126_variant_0": 1,
+    "ascii_126_variant_1": 1,
+    "ascii_126_variant_2": 1,
+    "ascii_32_variant_0": 1,
+    "ascii_32_variant_1": 1,
+    "ascii_32_variant_2": 1,
+    "ascii_33_variant_0": 1,
+    "ascii_33_variant_1": 1,
+    "ascii_33_variant_2": 1,
+    "ascii_34_variant_0": 1,
+    "ascii_34_variant_1": 1,
+    "ascii_34_variant_2": 1,
+    "ascii_35_variant_0": 1,
+    "ascii_35_variant_1": 1,
+    "ascii_35_variant_2": 1,
+    "ascii_36_variant_0": 1,
+    "ascii_36_variant_1": 1,
+    "ascii_36_variant_2": 1,
+    "ascii_37_variant_0": 1,
+    "ascii_37_variant_1": 1,
+    "ascii_37_variant_2": 1,
+    "ascii_38_variant_0": 1,
+    "ascii_38_variant_1": 1,
+    "ascii_38_variant_2": 1,
+    "ascii_39_variant_0": 1,
+    "ascii_39_variant_1": 1,
+    "ascii_39_variant_2": 1,
+    "ascii_40_variant_0": 1,
+    "ascii_40_variant_1": 1,
+    "ascii_40_variant_2": 1,
+    "ascii_41_variant_0": 1,
+    "ascii_41_variant_1": 1,
+    "ascii_41_variant_2": 1,
+    "ascii_42_variant_0": 1,
+    "ascii_42_variant_1": 1,
+    "ascii_42_variant_2": 1,
+    "ascii_43_variant_0": 1,
+    "ascii_43_variant_1": 1,
+    "ascii_43_variant_2": 1,
+    "ascii_44_variant_0": 1,
+    "ascii_44_variant_1": 1,
+    "ascii_44_variant_2": 1,
+    "ascii_45_variant_0": 1,
+    "ascii_45_variant_1": 1,
+    "ascii_45_variant_2": 1,
+    "ascii_46_variant_0": 1,
+    "ascii_46_variant_1": 1,
+    "ascii_46_variant_2": 1,
+    "ascii_47_variant_0": 1,
+    "ascii_47_variant_1": 1,
+    "ascii_47_variant_2": 1,
+    "ascii_48_variant_0": 1,
+    "ascii_48_variant_1": 1,
+    "ascii_48_variant_2": 1,
+    "ascii_49_variant_0": 1,
+    "ascii_49_variant_1": 1,
+    "ascii_49_variant_2": 1,
+    "ascii_50_variant_0": 1,
+    "ascii_50_variant_1": 1,
+    "ascii_50_variant_2": 1,
+    "ascii_51_variant_0": 1,
+    "ascii_51_variant_1": 1,
+    "ascii_51_variant_2": 1,
+    "ascii_52_variant_0": 1,
+    "ascii_52_variant_1": 1,
+    "ascii_52_variant_2": 1,
+    "ascii_53_variant_0": 1,
+    "ascii_53_variant_1": 1,
+    "ascii_53_variant_2": 1,
+    "ascii_54_variant_0": 1,
+    "ascii_54_variant_1": 1,
+    "ascii_54_variant_2": 1,
+    "ascii_55_variant_0": 1,
+    "ascii_55_variant_1": 1,
+    "ascii_55_variant_2": 1,
+    "ascii_56_variant_0": 1,
+    "ascii_56_variant_1": 1,
+    "ascii_56_variant_2": 1,
+    "ascii_57_variant_0": 1,
+    "ascii_57_variant_1": 1,
+    "ascii_57_variant_2": 1,
+    "ascii_58_variant_0": 1,
+    "ascii_58_variant_1": 1,
+    "ascii_58_variant_2": 1,
+    "ascii_59_variant_0": 1,
+    "ascii_59_variant_1": 1,
+    "ascii_59_variant_2": 1,
+    "ascii_60_variant_0": 1,
+    "ascii_60_variant_1": 1,
+    "ascii_60_variant_2": 1,
+    "ascii_61_variant_0": 1,
+    "ascii_61_variant_1": 1,
+    "ascii_61_variant_2": 1,
+    "ascii_62_variant_0": 1,
+    "ascii_62_variant_1": 1,
+    "ascii_62_variant_2": 1,
+    "ascii_63_variant_0": 1,
+    "ascii_63_variant_1": 1,
+    "ascii_63_variant_2": 1,
+    "ascii_64_variant_0": 1,
+    "ascii_64_variant_1": 1,
+    "ascii_64_variant_2": 1,
+    "ascii_65_variant_0": 1,
+    "ascii_65_variant_1": 1,
+    "ascii_65_variant_2": 1,
+    "ascii_66_variant_0": 1,
+    "ascii_66_variant_1": 1,
+    "ascii_66_variant_2": 1,
+    "ascii_67_variant_0": 1,
+    "ascii_67_variant_1": 1,
+    "ascii_67_variant_2": 1,
+    "ascii_68_variant_0": 1,
+    "ascii_68_variant_1": 1,
+    "ascii_68_variant_2": 1,
+    "ascii_69_variant_0": 1,
+    "ascii_69_variant_1": 1,
+    "ascii_69_variant_2": 1,
+    "ascii_70_variant_0": 1,
+    "ascii_70_variant_1": 1,
+    "ascii_70_variant_2": 1,
+    "ascii_71_variant_0": 1,
+    "ascii_71_variant_1": 1,
+    "ascii_71_variant_2": 1,
+    "ascii_72_variant_0": 1,
+    "ascii_72_variant_1": 1,
+    "ascii_72_variant_2": 1,
+    "ascii_73_variant_0": 1,
+    "ascii_73_variant_1": 1,
+    "ascii_73_variant_2": 1,
+    "ascii_74_variant_0": 1,
+    "ascii_74_variant_1": 1,
+    "ascii_74_variant_2": 1,
+    "ascii_75_variant_0": 1,
+    "ascii_75_variant_1": 1,
+    "ascii_75_variant_2": 1,
+    "ascii_76_variant_0": 1,
+    "ascii_76_variant_1": 1,
+    "ascii_76_variant_2": 1,
+    "ascii_77_variant_0": 1,
+    "ascii_77_variant_1": 1,
+    "ascii_77_variant_2": 1,
+    "ascii_78_variant_0": 1,
+    "ascii_78_variant_1": 1,
+    "ascii_78_variant_2": 1,
+    "ascii_79_variant_0": 1,
+    "ascii_79_variant_1": 1,
+    "ascii_79_variant_2": 1,
+    "ascii_80_variant_0": 1,
+    "ascii_80_variant_1": 1,
+    "ascii_80_variant_2": 1,
+    "ascii_81_variant_0": 1,
+    "ascii_81_variant_1": 1,
+    "ascii_81_variant_2": 1,
+    "ascii_82_variant_0": 1,
+    "ascii_82_variant_1": 1,
+    "ascii_82_variant_2": 1,
+    "ascii_83_variant_0": 1,
+    "ascii_83_variant_1": 1,
+    "ascii_83_variant_2": 1,
+    "ascii_84_variant_0": 1,
+    "ascii_84_variant_1": 1,
+    "ascii_84_variant_2": 1,
+    "ascii_85_variant_0": 1,
+    "ascii_85_variant_1": 1,
+    "ascii_85_variant_2": 1,
+    "ascii_86_variant_0": 1,
+    "ascii_86_variant_1": 1,
+    "ascii_86_variant_2": 1,
+    "ascii_87_variant_0": 1,
+    "ascii_87_variant_1": 1,
+    "ascii_87_variant_2": 1,
+    "ascii_88_variant_0": 1,
+    "ascii_88_variant_1": 1,
+    "ascii_88_variant_2": 1,
+    "ascii_89_variant_0": 1,
+    "ascii_89_variant_1": 1,
+    "ascii_89_variant_2": 1,
+    "ascii_90_variant_0": 1,
+    "ascii_90_variant_1": 1,
+    "ascii_90_variant_2": 1,
+    "ascii_91_variant_0": 1,
+    "ascii_91_variant_1": 1,
+    "ascii_91_variant_2": 1,
+    "ascii_92_variant_0": 1,
+    "ascii_92_variant_1": 1,
+    "ascii_92_variant_2": 1,
+    "ascii_93_variant_0": 1,
+    "ascii_93_variant_1": 1,
+    "ascii_93_variant_2": 1,
+    "ascii_94_variant_0": 1,
+    "ascii_94_variant_1": 1,
+    "ascii_94_variant_2": 1,
+    "ascii_95_variant_0": 1,
+    "ascii_95_variant_1": 1,
+    "ascii_95_variant_2": 1,
+    "ascii_96_variant_0": 1,
+    "ascii_96_variant_1": 1,
+    "ascii_96_variant_2": 1,
+    "ascii_97_variant_0": 1,
+    "ascii_97_variant_1": 1,
+    "ascii_97_variant_2": 1,
+    "ascii_98_variant_0": 1,
+    "ascii_98_variant_1": 1,
+    "ascii_98_variant_2": 1,
+    "ascii_99_variant_0": 1,
+    "ascii_99_variant_1": 1,
+    "ascii_99_variant_2": 1,
+    "ascii_case_conversion": 2,
+    "ascii_character_shift": 32,
+    "ascii_constant": 95,
+    "ascii_digit_pair_difference": 1,
+    "ascii_digit_pair_product": 1,
+    "ascii_digit_pair_sum": 1,
+    "cell-management": 3,
+    "conditionals": 264,
+    "copy_preserve_source": 1,
+    "copy_preserve_source_verified": 1,
+    "digit_count_down": 1,
+    "digit_count_up": 1,
+    "echo_copy_distinct": 7,
+    "echo_fixed_length": 64,
+    "echo_line": 1,
+    "echo_line_verified": 5,
+    "echo_single_byte": 98,
+    "echo_verified": 7,
+    "equal_target_verified": 256,
+    "factorial": 1,
+    "fibonacci": 1,
+    "fibonacci_0_terms": 1,
+    "fibonacci_1_terms": 1,
+    "fibonacci_2_terms": 1,
+    "fibonacci_3_terms": 1,
+    "fibonacci_4_terms": 1,
+    "fibonacci_5_terms": 1,
+    "fibonacci_6_terms": 1,
+    "fibonacci_7_terms": 1,
+    "fibonacci_8_terms": 1,
+    "fibonacci_9_terms": 1,
+    "fixed_length_palindrome": 63,
+    "fixed_string_output": 1106,
+    "fizzbuzz_1_100": 1,
+    "io-transform": 2,
+    "left_rotate_fixed_length": 63,
+    "line_length_raw_byte": 1,
+    "move_and_clear": 1,
+    "parse_two_ascii_digits": 1,
+    "parse_two_digits_verified": 100,
+    "prefix_sum_10": 1,
+    "prefix_sum_11": 1,
+    "prefix_sum_12": 1,
+    "prefix_sum_13": 1,
+    "prefix_sum_14": 1,
+    "prefix_sum_15": 1,
+    "prefix_sum_16": 1,
+    "prefix_sum_2": 1,
+    "prefix_sum_3": 1,
+    "prefix_sum_4": 1,
+    "prefix_sum_5": 1,
+    "prefix_sum_6": 1,
+    "prefix_sum_7": 1,
+    "prefix_sum_8": 1,
+    "prefix_sum_9": 1,
+    "raw_array_prefix_sum": 15,
+    "raw_array_sum": 15,
+    "raw_byte_add": 298,
+    "raw_byte_equality_general": 1,
+    "raw_byte_subtract": 298,
+    "raw_mod_3_remainder_0": 1,
+    "raw_mod_3_remainder_1": 1,
+    "raw_mod_3_remainder_2": 1,
+    "raw_product_fold": 18,
+    "repeat_fixed_raw_value": 1,
+    "repeat_input_ascii_count": 1,
+    "repeat_input_raw_count": 1,
+    "repeat_output_loop": 6080,
+    "repeat_output_unrolled": 6080,
+    "repeat_verified": 3040,
+    "reverse_exact_2": 4,
+    "reverse_exact_3": 4,
+    "reverse_exact_4": 4,
+    "reverse_exact_5": 4,
+    "reverse_exact_6": 4,
+    "reverse_fixed_length": 63,
+    "reverse_line": 1
+  },
+  "records_by_family_and_split": {
+    "arithmetic": {
+      "challenge": 0,
+      "test": 20,
+      "train": 155,
+      "validation": 21
+    },
+    "array_sum_verified": {
+      "challenge": 0,
+      "test": 1,
+      "train": 29,
+      "validation": 1
+    },
+    "ascii_100_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_100_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_100_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_101_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_101_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_101_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_102_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_102_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_102_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_103_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_103_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_103_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_104_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_104_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_104_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_105_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_105_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_105_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_106_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_106_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_106_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_107_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_107_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_107_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_108_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_108_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_108_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_109_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_109_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_109_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_110_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_110_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_110_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_111_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_111_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_111_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_112_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_112_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_112_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_113_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_113_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_113_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_114_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_114_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_114_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_115_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_115_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_115_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_116_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_116_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_116_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_117_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_117_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_117_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_118_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_118_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_118_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_119_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_119_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_119_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_120_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_120_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_120_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_121_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_121_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_121_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_122_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_122_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_122_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_123_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_123_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_123_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_124_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_124_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_124_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_125_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_125_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_125_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_126_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_126_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_126_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_32_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_32_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_32_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_33_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_33_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_33_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_34_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_34_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_34_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_35_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_35_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_35_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_36_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_36_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_36_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_37_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_37_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_37_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_38_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_38_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_38_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_39_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_39_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_39_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_40_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_40_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_40_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_41_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_41_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_41_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_42_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_42_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_42_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_43_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_43_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_43_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_44_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_44_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_44_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_45_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_45_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_45_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_46_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_46_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_46_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_47_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_47_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_47_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_48_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_48_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_48_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_49_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_49_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_49_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_50_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_50_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_50_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_51_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_51_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_51_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_52_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_52_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_52_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_53_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_53_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_53_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_54_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_54_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_54_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_55_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_55_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_55_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_56_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_56_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_56_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_57_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_57_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_57_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_58_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_58_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_58_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_59_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_59_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_59_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_60_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_60_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_60_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_61_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_61_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_61_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_62_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_62_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_62_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_63_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_63_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_63_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_64_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_64_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_64_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_65_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_65_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_65_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_66_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_66_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_66_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_67_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_67_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_67_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_68_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_68_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_68_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_69_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_69_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_69_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_70_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_70_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_70_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_71_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_71_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_71_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_72_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_72_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_72_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_73_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_73_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_73_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_74_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_74_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_74_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_75_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_75_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_75_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_76_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_76_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_76_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_77_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_77_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_77_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_78_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_78_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_78_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_79_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_79_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_79_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_80_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_80_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_80_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_81_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_81_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "ascii_81_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_82_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_82_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_82_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_83_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_83_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_83_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_84_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_84_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_84_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_85_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_85_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_85_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_86_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_86_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_86_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_87_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_87_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_87_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_88_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_88_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_88_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_89_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_89_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_89_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_90_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_90_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_90_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_91_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_91_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_91_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_92_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_92_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_92_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_93_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_93_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_93_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_94_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_94_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_94_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_95_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_95_variant_1": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_95_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_96_variant_0": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_96_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_96_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_97_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_97_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_97_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_98_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_98_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_98_variant_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "ascii_99_variant_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_99_variant_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_99_variant_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_case_conversion": {
+      "challenge": 0,
+      "test": 0,
+      "train": 2,
+      "validation": 0
+    },
+    "ascii_character_shift": {
+      "challenge": 0,
+      "test": 2,
+      "train": 26,
+      "validation": 4
+    },
+    "ascii_constant": {
+      "challenge": 0,
+      "test": 8,
+      "train": 79,
+      "validation": 8
+    },
+    "ascii_digit_pair_difference": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_digit_pair_product": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_digit_pair_sum": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "cell-management": {
+      "challenge": 0,
+      "test": 1,
+      "train": 1,
+      "validation": 1
+    },
+    "conditionals": {
+      "challenge": 0,
+      "test": 26,
+      "train": 211,
+      "validation": 27
+    },
+    "copy_preserve_source": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "copy_preserve_source_verified": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "digit_count_down": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "digit_count_up": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "echo_copy_distinct": {
+      "challenge": 0,
+      "test": 0,
+      "train": 7,
+      "validation": 0
+    },
+    "echo_fixed_length": {
+      "challenge": 0,
+      "test": 7,
+      "train": 49,
+      "validation": 8
+    },
+    "echo_line": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "echo_line_verified": {
+      "challenge": 0,
+      "test": 0,
+      "train": 5,
+      "validation": 0
+    },
+    "echo_single_byte": {
+      "challenge": 0,
+      "test": 11,
+      "train": 77,
+      "validation": 10
+    },
+    "echo_verified": {
+      "challenge": 0,
+      "test": 0,
+      "train": 7,
+      "validation": 0
+    },
+    "equal_target_verified": {
+      "challenge": 0,
+      "test": 26,
+      "train": 205,
+      "validation": 25
+    },
+    "factorial": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_0_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_1_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_2_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_3_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_4_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_5_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "fibonacci_6_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "fibonacci_7_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_8_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci_9_terms": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fixed_length_palindrome": {
+      "challenge": 63,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "fixed_string_output": {
+      "challenge": 0,
+      "test": 111,
+      "train": 884,
+      "validation": 111
+    },
+    "fizzbuzz_1_100": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "io-transform": {
+      "challenge": 0,
+      "test": 2,
+      "train": 0,
+      "validation": 0
+    },
+    "left_rotate_fixed_length": {
+      "challenge": 0,
+      "test": 8,
+      "train": 48,
+      "validation": 7
+    },
+    "line_length_raw_byte": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "move_and_clear": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "parse_two_ascii_digits": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "parse_two_digits_verified": {
+      "challenge": 0,
+      "test": 9,
+      "train": 73,
+      "validation": 18
+    },
+    "prefix_sum_10": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_11": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "prefix_sum_12": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_13": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_14": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_15": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "prefix_sum_16": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "prefix_sum_3": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_4": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_5": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_6": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_7": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "prefix_sum_8": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "prefix_sum_9": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_array_prefix_sum": {
+      "challenge": 15,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "raw_array_sum": {
+      "challenge": 15,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "raw_byte_add": {
+      "challenge": 0,
+      "test": 35,
+      "train": 237,
+      "validation": 26
+    },
+    "raw_byte_equality_general": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_byte_subtract": {
+      "challenge": 0,
+      "test": 27,
+      "train": 245,
+      "validation": 26
+    },
+    "raw_mod_3_remainder_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_mod_3_remainder_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_mod_3_remainder_2": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_product_fold": {
+      "challenge": 18,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "repeat_fixed_raw_value": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_input_ascii_count": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_input_raw_count": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_output_loop": {
+      "challenge": 0,
+      "test": 605,
+      "train": 4862,
+      "validation": 613
+    },
+    "repeat_output_unrolled": {
+      "challenge": 0,
+      "test": 610,
+      "train": 4857,
+      "validation": 613
+    },
+    "repeat_verified": {
+      "challenge": 0,
+      "test": 307,
+      "train": 2434,
+      "validation": 299
+    },
+    "reverse_exact_2": {
+      "challenge": 0,
+      "test": 2,
+      "train": 2,
+      "validation": 0
+    },
+    "reverse_exact_3": {
+      "challenge": 0,
+      "test": 0,
+      "train": 4,
+      "validation": 0
+    },
+    "reverse_exact_4": {
+      "challenge": 0,
+      "test": 0,
+      "train": 4,
+      "validation": 0
+    },
+    "reverse_exact_5": {
+      "challenge": 0,
+      "test": 0,
+      "train": 4,
+      "validation": 0
+    },
+    "reverse_exact_6": {
+      "challenge": 0,
+      "test": 1,
+      "train": 3,
+      "validation": 0
+    },
+    "reverse_fixed_length": {
+      "challenge": 0,
+      "test": 4,
+      "train": 51,
+      "validation": 8
+    },
+    "reverse_line": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    }
+  },
+  "records_by_split": {
+    "challenge": 114,
+    "test": 1854,
+    "train": 14831,
+    "validation": 1854
+  },
+  "records_total": 18653,
+  "schema_version": 1,
+  "split_rule": "stable SHA-256 ordering stratified by category; approximately 80/10/10 for regular splits",
+  "test_case_io_encoding": "Latin-1: each character maps to one input/output byte",
+  "train_only_families": [
+    "ascii_digit_pair_difference",
+    "ascii_digit_pair_product",
+    "ascii_digit_pair_sum",
+    "factorial",
+    "fibonacci",
+    "fizzbuzz_1_100",
+    "line_length_raw_byte",
+    "parse_two_ascii_digits",
+    "raw_byte_equality_general"
+  ],
+  "verified_test_cases": 26817
+}
