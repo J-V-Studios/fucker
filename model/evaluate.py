@@ -183,7 +183,7 @@ def main() -> int:
         inputs = tokenizer(rendered, return_tensors="pt").to(model.device)
         outputs = model.generate(
             **inputs,
-            do_sample=False if args.candidates == 1 else not args.greedy,
+            do_sample=not args.greedy,
             temperature=0.2 if not args.greedy else None,
             top_p=0.9 if not args.greedy else None,
             repetition_penalty=1.0,
