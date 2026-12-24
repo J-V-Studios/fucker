@@ -1,0 +1,29 @@
+{
+  "current_verdict": "iterative 1.5B LoRA is insufficient for a high-quality Brainfuck generalist",
+  "causes": [
+    "Training examples are overwhelmingly repetitive simple templates",
+    "Advanced algorithms are sparse and many remain unimplemented",
+    "No complete GCD, division, sorting, decimal formatting, or variable-structure benchmark",
+    "The challenge suite is under-trained and 114 is too small for confidence",
+    "LoRA on a 1.5B model is not receiving enough algorithmic diversity",
+    "There is no execution-weighted RL/rejection mining yet",
+    "There is no independent teacher model or multi-candidate repair loop",
+    "A 4070 can validate and train but cannot comfortably explore heavy 7B/32B/70B candidates"
+  ],
+  "recommended_architecture": {
+    "local_student": "3B or 7B coding/reasoning model, not 1.5B first",
+    "teacher": "32B or 70B open reasoning/coding model on remote GPU",
+    "training": "completion-only SFT, DPO/ORPO reject mining, RLVR-style execution rewards",
+    "corpus": "100K–1M verified instruction/program pairs plus repair traces",
+    "benchmark": "at least 500 external prompt families and 5000 challenge cases",
+    "search": "Generate 8–64 candidates, verify every candidate with Tritium, keep winners/losers",
+    "serving": "Merged BF16 model, tested GGUF quantized variants, vLLM/SGLang for GPU serving",
+    "hardware": "Remote 24GB–80GB GPU for student; 48GB–8xH100 for heavy teacher"
+  },
+  "stop_conditions": [
+    "Do not promote on eval_loss",
+    "Do not promote under 80% Pass@1 on broad simple suite",
+    "Do not promote if challenge score is below 50%",
+    "Do not continue another 1.5B LoRA run merely to extend epochs"
+  ]
+}
