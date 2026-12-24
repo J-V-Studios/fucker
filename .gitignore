@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Training outputs
+model/output/
+model/.venv/
+
+# Temporary datasets and verification
+/tmp/
+*.tmp
+*.log
+
+# Editors and OS
+.DS_Store
+.vscode/

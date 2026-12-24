@@ -1,0 +1,403 @@
+{
+  "challenge_families": [
+    "copy_preserve_source",
+    "fixed_length_palindrome",
+    "move_and_clear",
+    "raw_array_prefix_sum",
+    "raw_array_sum",
+    "raw_product_fold",
+    "reverse_line"
+  ],
+  "challenge_usage": "evaluation only; families excluded from train/validation/test",
+  "external_sources": [
+    "https://esolangs.org/wiki/FizzBuzz"
+  ],
+  "interpreter": "/tmp/opencode/fucker-tritium-source/tritium/bfi.out",
+  "records_by_category": {
+    "algorithms": 70,
+    "arithmetic": 844,
+    "cell-management": 5,
+    "conditionals": 265,
+    "constants": 6175,
+    "io-echo": 65,
+    "io-transform": 36,
+    "loops": 6085,
+    "string-transform": 128,
+    "strings": 1106
+  },
+  "records_by_category_and_split": {
+    "algorithms": {
+      "challenge": 63,
+      "test": 1,
+      "train": 5,
+      "validation": 1
+    },
+    "arithmetic": {
+      "challenge": 48,
+      "test": 79,
+      "train": 638,
+      "validation": 79
+    },
+    "cell-management": {
+      "challenge": 2,
+      "test": 1,
+      "train": 1,
+      "validation": 1
+    },
+    "conditionals": {
+      "challenge": 0,
+      "test": 26,
+      "train": 213,
+      "validation": 26
+    },
+    "constants": {
+      "challenge": 0,
+      "test": 618,
+      "train": 4939,
+      "validation": 618
+    },
+    "io-echo": {
+      "challenge": 0,
+      "test": 6,
+      "train": 53,
+      "validation": 6
+    },
+    "io-transform": {
+      "challenge": 0,
+      "test": 4,
+      "train": 28,
+      "validation": 4
+    },
+    "loops": {
+      "challenge": 0,
+      "test": 608,
+      "train": 4869,
+      "validation": 608
+    },
+    "string-transform": {
+      "challenge": 1,
+      "test": 13,
+      "train": 101,
+      "validation": 13
+    },
+    "strings": {
+      "challenge": 0,
+      "test": 111,
+      "train": 884,
+      "validation": 111
+    }
+  },
+  "records_by_family": {
+    "arithmetic": 196,
+    "ascii_case_conversion": 2,
+    "ascii_character_shift": 32,
+    "ascii_constant": 95,
+    "ascii_digit_pair_difference": 1,
+    "ascii_digit_pair_product": 1,
+    "ascii_digit_pair_sum": 1,
+    "cell-management": 3,
+    "conditionals": 264,
+    "copy_preserve_source": 1,
+    "copy_preserve_source_verified": 1,
+    "digit_count_down": 1,
+    "digit_count_up": 1,
+    "echo_fixed_length": 64,
+    "echo_line": 1,
+    "factorial": 1,
+    "fibonacci": 1,
+    "fixed_length_palindrome": 63,
+    "fixed_string_output": 1106,
+    "fizzbuzz_1_100": 1,
+    "io-transform": 2,
+    "left_rotate_fixed_length": 63,
+    "line_length_raw_byte": 1,
+    "move_and_clear": 1,
+    "parse_two_ascii_digits": 1,
+    "raw_array_prefix_sum": 15,
+    "raw_array_sum": 15,
+    "raw_byte_add": 298,
+    "raw_byte_equality_general": 1,
+    "raw_byte_subtract": 298,
+    "raw_mod_3_remainder_0": 1,
+    "raw_mod_3_remainder_1": 1,
+    "raw_mod_3_remainder_2": 1,
+    "raw_product_fold": 18,
+    "repeat_fixed_raw_value": 1,
+    "repeat_input_ascii_count": 1,
+    "repeat_input_raw_count": 1,
+    "repeat_output_loop": 6080,
+    "repeat_output_unrolled": 6080,
+    "reverse_fixed_length": 63,
+    "reverse_line": 1
+  },
+  "records_by_family_and_split": {
+    "arithmetic": {
+      "challenge": 0,
+      "test": 20,
+      "train": 154,
+      "validation": 22
+    },
+    "ascii_case_conversion": {
+      "challenge": 0,
+      "test": 0,
+      "train": 2,
+      "validation": 0
+    },
+    "ascii_character_shift": {
+      "challenge": 0,
+      "test": 2,
+      "train": 26,
+      "validation": 4
+    },
+    "ascii_constant": {
+      "challenge": 0,
+      "test": 8,
+      "train": 79,
+      "validation": 8
+    },
+    "ascii_digit_pair_difference": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_digit_pair_product": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "ascii_digit_pair_sum": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "cell-management": {
+      "challenge": 0,
+      "test": 1,
+      "train": 1,
+      "validation": 1
+    },
+    "conditionals": {
+      "challenge": 0,
+      "test": 26,
+      "train": 212,
+      "validation": 26
+    },
+    "copy_preserve_source": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "copy_preserve_source_verified": {
+      "challenge": 0,
+      "test": 0,
+      "train": 0,
+      "validation": 1
+    },
+    "digit_count_down": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "digit_count_up": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "echo_fixed_length": {
+      "challenge": 0,
+      "test": 6,
+      "train": 52,
+      "validation": 6
+    },
+    "echo_line": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "factorial": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fibonacci": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "fixed_length_palindrome": {
+      "challenge": 63,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "fixed_string_output": {
+      "challenge": 0,
+      "test": 111,
+      "train": 884,
+      "validation": 111
+    },
+    "fizzbuzz_1_100": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "io-transform": {
+      "challenge": 0,
+      "test": 2,
+      "train": 0,
+      "validation": 0
+    },
+    "left_rotate_fixed_length": {
+      "challenge": 0,
+      "test": 9,
+      "train": 48,
+      "validation": 6
+    },
+    "line_length_raw_byte": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "move_and_clear": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "parse_two_ascii_digits": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_array_prefix_sum": {
+      "challenge": 15,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "raw_array_sum": {
+      "challenge": 15,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "raw_byte_add": {
+      "challenge": 0,
+      "test": 33,
+      "train": 237,
+      "validation": 28
+    },
+    "raw_byte_equality_general": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_byte_subtract": {
+      "challenge": 0,
+      "test": 26,
+      "train": 243,
+      "validation": 29
+    },
+    "raw_mod_3_remainder_0": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_mod_3_remainder_1": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "raw_mod_3_remainder_2": {
+      "challenge": 0,
+      "test": 1,
+      "train": 0,
+      "validation": 0
+    },
+    "raw_product_fold": {
+      "challenge": 18,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    },
+    "repeat_fixed_raw_value": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_input_ascii_count": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_input_raw_count": {
+      "challenge": 0,
+      "test": 0,
+      "train": 1,
+      "validation": 0
+    },
+    "repeat_output_loop": {
+      "challenge": 0,
+      "test": 608,
+      "train": 4864,
+      "validation": 608
+    },
+    "repeat_output_unrolled": {
+      "challenge": 0,
+      "test": 610,
+      "train": 4860,
+      "validation": 610
+    },
+    "reverse_fixed_length": {
+      "challenge": 0,
+      "test": 4,
+      "train": 52,
+      "validation": 7
+    },
+    "reverse_line": {
+      "challenge": 1,
+      "test": 0,
+      "train": 0,
+      "validation": 0
+    }
+  },
+  "records_by_split": {
+    "challenge": 114,
+    "test": 1467,
+    "train": 11731,
+    "validation": 1467
+  },
+  "records_total": 14779,
+  "schema_version": 1,
+  "split_rule": "stable SHA-256 ordering stratified by category; approximately 80/10/10 for regular splits",
+  "test_case_io_encoding": "Latin-1: each character maps to one input/output byte",
+  "train_only_families": [
+    "ascii_digit_pair_difference",
+    "ascii_digit_pair_product",
+    "ascii_digit_pair_sum",
+    "factorial",
+    "fibonacci",
+    "fizzbuzz_1_100",
+    "line_length_raw_byte",
+    "parse_two_ascii_digits",
+    "raw_byte_equality_general"
+  ],
+  "verified_test_cases": 22851
+}

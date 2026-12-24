@@ -1,0 +1,54 @@
+base_model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+model_name: Fucker-1.5B-G1
+output_dir: model/output/fucker-g1
+merged_dir: model/output/fucker-g1-merged
+
+training:
+  balanced_dataset: dataset/train_balanced.jsonl
+  full_dataset: dataset/train.jsonl
+  validation_dataset: dataset/validation.jsonl
+  test_dataset: dataset/test.jsonl
+  challenge_dataset: dataset/challenge.jsonl
+  max_seq_length: 1024
+  packing: false
+  padding_free: false
+  epochs: 3
+  learning_rate: 0.0002
+  warmup_ratio: 0.03
+  lr_scheduler_type: cosine
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  gradient_checkpointing: true
+  bfloat16: true
+  logging_steps: 10
+  save_steps: 100
+  eval_steps: 100
+
+qlora:
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true
+  lora_r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+generation:
+  max_new_tokens: 2048
+  temperature: 0.2
+  top_p: 0.9
+  repetition_penalty: 1.05
+  candidates_per_prompt: 8
+
+tritium:
+  executable: /tmp/brainfuck-tools/tritium/bfi.out
+  timeout_seconds: 5
+  byte_cell_mode: true

@@ -1,0 +1,19 @@
+name: Model smoke
+
+on:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Verify model scripts
+        run: |
+          python3 -m py_compile model/*.py
+          python3 -m unittest discover -s tests -v
