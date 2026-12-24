@@ -1,4 +1,13 @@
 PYTHON ?= python3
+PROFILE ?= 4070
+DATASET ?= dataset/v6/train_balanced.jsonl
+MERGED ?= model/output/fucker-g1-clean-smoke-merged
+OUT ?= model/output/fucker.gguf
+QUANT ?= q4_k_m
+REPO ?= J-V-Studios/fucker
+MODEL_DIR ?= model/output/fucker-v5-fresh/adapter
+PROMOTION ?= model/output/overnight-20261224-054724/report.json
+PRIVATE_FLAG ?= --private
 
 .PHONY: test corpus corpus-force validate train-balanced train-balanced-force
 
@@ -36,3 +45,21 @@ train-balanced:
 
 train-balanced-force:
 	$(PYTHON) scripts/prepare_train.py --force
+
+install-4070:
+	bash install.sh 4070
+
+install-24gb:
+	bash install.sh 24gb
+
+install-48gb:
+	bash install.sh 48gb
+
+train-profile:
+	model/.venv/bin/python model/run_profile.py --profile $(PROFILE) --dataset $(DATASET) --output model/output/fucker-$(PROFILE)
+
+export-gguf:
+	bash model/export_gguf.sh "$(MERGED)" "$(OUT)" "$(QUANT)"
+
+publish-huggingface:
+	model/.venv/bin/python model/publish_huggingface.py --repo "$(REPO)" --model-dir "$(MODEL_DIR)" --promotion "$(PROMOTION)" $(PRIVATE_FLAG)

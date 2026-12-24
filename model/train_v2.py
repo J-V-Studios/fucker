@@ -34,6 +34,8 @@ def main():
     parser.add_argument("--seed", type=int, default=2026)
     parser.add_argument("--max-steps", type=int, default=-1)
     parser.add_argument("--max-length", type=int, default=1024)
+    parser.add_argument("--lora-r", type=int, default=32)
+    parser.add_argument("--lora-alpha", type=int)
     parser.add_argument("--eval-steps", type=int, default=100)
     args = parser.parse_args()
 
@@ -76,7 +78,8 @@ def main():
     )
     model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True,
                                             gradient_checkpointing_kwargs={"use_reentrant": False})
-    lora = LoraConfig(r=32, lora_alpha=64, lora_dropout=0.05, bias="none", task_type="CAUSAL_LM",
+    lora_alpha = args.lora_alpha or args.lora_r * 2
+    lora = LoraConfig(r=args.lora_r, lora_alpha=lora_alpha, lora_dropout=0.05, bias="none", task_type="CAUSAL_LM",
                       target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
     config = SFTConfig(
         output_dir=str(args.output), num_train_epochs=args.epochs, max_steps=args.max_steps,
@@ -106,6 +109,7 @@ def main():
         "validation_sha256": hashlib.sha256(args.validation.read_bytes()).hexdigest(),
         "steps": trainer.state.global_step, "eval_loss": metrics["eval_loss"],
         "epochs": args.epochs, "learning_rate": args.learning_rate, "seed": args.seed,
+        "lora_r": args.lora_r, "lora_alpha": lora_alpha,
         "packing": False, "padding_free": False, "completion_only_loss": True,
     }
     (args.output / "run.json").write_text(json.dumps(metadata, indent=2) + "\n")

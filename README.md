@@ -1,5 +1,39 @@
 # Fucker
 
+## Automatic installation
+
+```bash
+./install.sh              # detect hardware
+./install.sh 4070         # 12 GB NVIDIA profile
+./install.sh 24gb         # 24 GB profile
+./install.sh 48gb         # 48 GB profile
+./install.sh 80gb         # 80 GB profile
+./install.sh cluster      # larger remote/cluster profile
+./install.sh cpu          # CPU-only profile
+```
+
+## Hardware profile training
+
+```bash
+make train-profile PROFILE=4070 DATASET=dataset/v6/train_balanced.jsonl
+```
+
+## Hugging Face publishing
+
+Set the token outside Git:
+
+```bash
+export HF_TOKEN='hf_...'
+make publish-huggingface \
+  REPO='J-V-Studios/fucker-v1' \
+  MODEL_DIR='model/output/fucker-v5-fresh/adapter' \
+  PROMOTION='model/output/overnight-20261224-054724/report.json' \
+  PRIVATE_FLAG='--private'
+```
+
+Publishing is gated by a complete promotion report and dry-runnable before network access.
+
+
 Fucker is a Brainfuck-only programming model project. This repository currently builds and validates its training corpus; model training and inference are not wired up yet.
 
 ## Corpus format

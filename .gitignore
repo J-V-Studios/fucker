@@ -6,6 +6,10 @@ __pycache__/
 # Training outputs
 model/output/
 model/.venv/
+model/tools/
+*.gguf
+.huggingface/
+HF_TOKEN
 
 # Temporary datasets and verification
 /tmp/

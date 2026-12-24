@@ -19,6 +19,7 @@ fi
 
 uv pip install --python "$VENV/bin/python" --upgrade pip setuptools wheel
 uv pip install --python "$VENV/bin/python" --index-strategy unsafe-best-match -r "$ROOT/model/requirements-cuda.txt"
+uv pip install --python "$VENV/bin/python" huggingface_hub
 "$VENV/bin/python" - <<'PY'
 import torch
 print("PyTorch:", torch.__version__)

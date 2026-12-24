@@ -8,6 +8,52 @@ The base model scored 0/45 on the overnight validation benchmark. The v2 adapter
 
 Training loss and eval loss are not promotion criteria. Promotion requires an independent benchmark improvement with no severe family regressions.
 
+## Install on any supported machine
+
+```bash
+./install.sh             # detects hardware automatically
+./install.sh 4070        # 12 GB NVIDIA profile
+./install.sh 24gb        # 3B/24 GB profile
+./install.sh 48gb        # 7B/48 GB profile
+./install.sh 80gb        # 14B/80 GB profile
+./install.sh cluster     # 32B/cluster profile
+./install.sh cpu         # CPU-only environment
+```
+
+## Hardware profile training
+
+```bash
+make train-profile PROFILE=4070 DATASET=dataset/v6/train_balanced.jsonl
+```
+
+Profile settings are in `model/profiles.yaml`. The default 4070 profile uses 1.5B NF4 rank-32 LoRA. Larger profiles require compatible GPU/cluster memory and can be slower.
+
+## Hugging Face publishing
+
+Create a token in environment, never in Git:
+
+```bash
+export HF_TOKEN='hf_...'
+make publish-huggingface \
+  REPO='J-V-Studios/fucker-v1' \
+  MODEL_DIR='model/output/fucker-g1-clean-smoke-merged' \
+  PROMOTION='model/output/overnight-20261224-054724/report.json' \
+  PRIVATE_FLAG='--private'
+```
+
+Publishing refuses non-complete promotion reports. GitHub/Hugging Face credentials are never stored in the repository.
+
+## GGUF export
+
+```bash
+make export-gguf \
+  MERGED='model/output/fucker-g1-clean-smoke-merged' \
+  OUT='model/output/fucker.gguf' \
+  QUANT='q4_k_m'
+```
+
+llama.cpp is cloned only when `LLAMA_CPP_DIR` is not already configured.
+
 ## Run a candidate
 
 ```bash

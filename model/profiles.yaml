@@ -1,0 +1,60 @@
+profiles:
+  cpu:
+    base_model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+    quantization: false
+    max_seq_length: 1024
+    rank: 16
+    batch_size: 1
+    gradient_accumulation: 8
+    epochs: 1
+    learning_rate: 0.0001
+
+  4070:
+    base_model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+    quantization: nf4
+    max_seq_length: 1024
+    rank: 32
+    batch_size: 1
+    gradient_accumulation: 8
+    epochs: 3
+    learning_rate: 0.0001
+
+  24gb:
+    base_model: Qwen/Qwen2.5-Coder-3B-Instruct
+    quantization: nf4
+    max_seq_length: 2048
+    rank: 64
+    batch_size: 1
+    gradient_accumulation: 8
+    epochs: 3
+    learning_rate: 0.00008
+
+  48gb:
+    base_model: Qwen/Qwen2.5-Coder-7B-Instruct
+    quantization: nf4
+    max_seq_length: 4096
+    rank: 128
+    batch_size: 1
+    gradient_accumulation: 16
+    epochs: 3
+    learning_rate: 0.00005
+
+  80gb:
+    base_model: Qwen/Qwen2.5-Coder-14B-Instruct
+    quantization: nf4
+    max_seq_length: 4096
+    rank: 128
+    batch_size: 1
+    gradient_accumulation: 16
+    epochs: 3
+    learning_rate: 0.00005
+
+  cluster:
+    base_model: Qwen/Qwen2.5-Coder-32B-Instruct
+    quantization: nf4
+    max_seq_length: 8192
+    rank: 256
+    batch_size: 1
+    gradient_accumulation: 32
+    epochs: 3
+    learning_rate: 0.00003
