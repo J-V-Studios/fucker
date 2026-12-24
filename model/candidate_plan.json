@@ -1,0 +1,22 @@
+{
+  "selected_training_case": "dataset/v6/train_balanced.jsonl",
+  "selected_validation_case": "dataset/v6/validation.jsonl",
+  "candidate_family_targets": [
+    "all printable ASCII constants",
+    "echo exactly one byte",
+    "reverse exactly 2/3/4/five bytes",
+    "two-digit decimal parse",
+    "array sum and prefix sum",
+    "Fibonacci and factorial",
+    "code-only output formatting"
+  ],
+  "no_retraining_before": "ASCII and reverse test families are expanded and verified",
+  "training_policy": "fresh base adapter; no continuation from v2/v5/v6",
+  "rank": 64,
+  "standalone_first": true,
+  "standalone_adapter_gate": "echo A,Q,0 and reverse abc/XYZ/123 must pass before merge",
+  "epochs": 3,
+  "learning_rate": 0.00008,
+  "promotion_gate": "exceed v2/v5 on validation, test, and arbitrary simple without fixed-string regressions",
+  "production_ready": false
+}

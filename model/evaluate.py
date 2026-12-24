@@ -154,8 +154,8 @@ def main() -> int:
     except ImportError as error:
         raise SystemExit("Missing ML dependencies. Install model/requirements-cuda.txt.") from error
 
-    if args.candidates < 1 or (args.greedy and args.candidates != 1):
-        parser.error("--candidates must be positive; greedy decoding requires one candidate")
+    if args.candidates < 1:
+        parser.error("--candidates must be positive")
     if args.output.exists():
         parser.error(f"Refusing to overwrite existing results: {args.output}")
     torch.manual_seed(args.seed)
@@ -183,7 +183,7 @@ def main() -> int:
         inputs = tokenizer(rendered, return_tensors="pt").to(model.device)
         outputs = model.generate(
             **inputs,
-            do_sample=not args.greedy,
+            do_sample=False if args.candidates == 1 else not args.greedy,
             temperature=0.2 if not args.greedy else None,
             top_p=0.9 if not args.greedy else None,
             repetition_penalty=1.0,

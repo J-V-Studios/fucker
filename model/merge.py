@@ -2,6 +2,7 @@
 """Merge a Fucker LoRA adapter into the base model."""
 
 import argparse
+import json
 from pathlib import Path
 
 
@@ -20,6 +21,8 @@ def main() -> int:
     except ImportError as error:
         raise SystemExit("Missing ML dependencies. Install model/requirements-cuda.txt.") from error
 
+    if args.output.exists() and any(args.output.iterdir()):
+        parser.error(f"Refusing to overwrite merged model: {args.output}")
     args.output.mkdir(parents=True, exist_ok=True)
     tokenizer = AutoTokenizer.from_pretrained(
         args.base, revision=args.revision, trust_remote_code=True
@@ -35,5 +38,20 @@ def main() -> int:
     model = model.merge_and_unload()
     model.save_pretrained(args.output, safe_serialization=True)
     tokenizer.save_pretrained(args.output)
+    metadata = {
+        "base_model": args.base,
+        "base_revision": args.revision,
+        "adapter": str(args.adapter),
+        "dtype": "float16",
+        "standalone": True,
+    }
+    (args.output / "fucker_merge.json").write_text(
+        json.dumps(metadata, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
     print(f"Merged model saved to {args.output}")
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
